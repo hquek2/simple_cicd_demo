@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CI/CD Demo</title>
+</head>
+<body>
+  <h1 id="env-message"></h1>
+  <script>
+    // Show message based on environment, injected by build process
+    const env = window.ENVIRONMENT || 'dev';
+    const message = env === 'prod'
+      ? 'Welcome to the Production Environment!'
+      : 'Welcome to the Development Environment!';
+    document.getElementById('env-message').textContent = message;
+  </script>
+</body>
+</html>
